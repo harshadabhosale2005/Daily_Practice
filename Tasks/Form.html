@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Complaint Form</title>
+    <link rel="stylesheet" href="Form.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Employee Complaint Form</h1>
+    </header>
+
+    <div class="container">
+
+        <form>
+
+            <label>Employee Name</label>
+            <div class="name-fields">
+
+                <div class="input-box">
+                    <i class="fa-solid fa-user"></i>
+                    <input type="text"  required>
+                    <small>First Name</small>
+                </div>
+
+                <div class="input-box">
+                    <i class="fa-solid fa-user"></i>
+                    <input type="text" required>
+                    <small>Last Name</small>
+                </div>
+
+            </div>
+
+            <div class="form-group">
+                <label>Employee Id Number</label>
+
+                <div class="input-icon">
+                    <i class="fa-solid fa-id-card"></i>
+                    <input type="text" required>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>Department</label>
+
+                <div class="input-icon">
+                    <i class="fa-solid fa-building"></i>
+                    <input type="text" required>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>Position</label>
+
+                <div class="input-icon">
+                    <i class="fa-solid fa-briefcase"></i>
+                    <input type="text" required>
+                </div>
+            </div>
+
+            <div class="form-group date-group">
+                <label>Date of Incident</label>
+
+                <div class="input-icon">
+                    <i class="fa-solid fa-calendar"></i>
+                    <input type="date" required>
+                </div>
+
+                <small>dd-MM-yyyy</small>
+            </div>
+
+            <div class="form-group">
+
+                <label>Nature of Complaint</label>
+
+                <div class="radio-option">
+                    <input type="radio" name="complaint" required>
+                    <span>Discrimination</span>
+                </div>
+
+                <div class="radio-option">
+                    <input type="radio" name="complaint">
+                    <span>Conflict with Co-worker</span>
+                </div>
+
+                <div class="radio-option">
+                    <input type="radio" name="complaint">
+                    <span>Workplace Safety Concern</span>
+                </div>
+
+                <div class="radio-option">
+                    <input type="radio" name="complaint">
+                    <span>Harassment</span>
+                </div>
+
+                <div class="radio-option">
+                    <input type="radio" name="complaint">
+                    <span>Other</span>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>Description of Incident</label>
+                <textarea rows="5" required></textarea>
+            </div>
+
+            <div class="acknowledgement">
+                <input type="checkbox" required>
+                <span>
+                    I acknowledge that the information provided in this
+                    complaint form is true and accurate to the best of
+                    my knowledge.
+                </span>
+            </div>
+
+            <div class="submit-area">
+                <button type="submit">Submit</button>
+            </div>
+
+        </form>
+
+    </div>
+
+</body>
+
+</html>
